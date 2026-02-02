@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locked In Fear - A Horror Experience</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Toast container for notifications -->
+        <div id="toast-container" class="toast-container"></div>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1769013649595-81e2c6aad1c5?crop=entropy&cs=srgb&fm=jpg&q=85')"></div>
+            <div class="hero-overlay"></div>
+            <div class="vignette"></div>
+            
+            <div class="hero-content">
+                <p class="section-label animate-fade-in-up">A Horror Experience</p>
+                <h1 class="hero-title animate-breathing">Locked In Fear</h1>
+                <p class="hero-description animate-fade-in-up" style="animation-delay: 0.1s;">
+                    Face your deepest fears in this psychological horror experience. 
+                    Something watches from the shadows. Will you survive the night?
+                </p>
+                
+                <p id="wishlist-count" class="wishlist-counter animate-fade-in-up" style="animation-delay: 0.2s; display: none;"></p>
+                
+                <div class="animate-fade-in-up" style="animation-delay: 0.3s;">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSf_SI1_7vhSlMf1K8jQ7CH5Un0wUyq6u1H2KlScooOQkflASg/viewform?usp=publish-editor" class="btn btn-primary" target="_blank">Join The Waitlist</a>
+                </div>
+            </div>
+            
+            <!-- Scroll indicator -->
+            <div class="scroll-indicator">
+                <svg class="chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </div>
+            
+            <!-- Fog effect -->
+            <div class="fog-effect"></div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="section-header scroll-fade-in">
+                    <p class="section-label">What Awaits You</p>
+                    <h2 class="section-title">Game Features</h2>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card scroll-fade-in scroll-stagger-1" data-index="0">
+                        <div class="feature-bar"></div>
+                        <h3 class="feature-title">Psychological Horror</h3>
+                        <p class="feature-description">Experience true terror that gets under your skin. No cheap jump scares - just pure, unrelenting dread.</p>
+                    </div>
+                    <div class="feature-card scroll-fade-in scroll-stagger-2" data-index="1">
+                        <div class="feature-bar"></div>
+                        <h3 class="feature-title">Immersive Atmosphere</h3>
+                        <p class="feature-description">Every shadow hides a secret. Every sound could be your last warning. Trust nothing.</p>
+                    </div>
+                    <div class="feature-card scroll-fade-in scroll-stagger-3" data-index="2">
+                        <div class="feature-bar"></div>
+                        <h3 class="feature-title">Your Choices Matter</h3>
+                        <p class="feature-description">Multiple endings await based on your decisions. Will you confront the darkness or succumb to it?</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <div class="section-header scroll-fade-in">
+                    <p class="section-label">Glimpses Into The Darkness</p>
+                    <h2 class="section-title">Screenshots</h2>
+                </div>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item gallery-item-large scroll-scale-up scroll-stagger-1">
+                        <img src="https://images.unsplash.com/photo-1761410777083-0812af765065?crop=entropy&cs=srgb&fm=jpg&q=85" alt="Dark hallway">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                    <div class="gallery-item scroll-scale-up scroll-stagger-2">
+                        <img src="https://images.unsplash.com/photo-1763895668632-8145aa539123?crop=entropy&cs=srgb&fm=jpg&q=85" alt="Snowy park night">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                    <div class="gallery-item scroll-scale-up scroll-stagger-3">
+                        <img src="https://images.unsplash.com/photo-1618833652136-bc660efff634?crop=entropy&cs=srgb&fm=jpg&q=85" alt="Spooky figures">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                    <div class="gallery-item scroll-scale-up scroll-stagger-4">
+                        <img src="https://images.unsplash.com/photo-1737525589029-b26d4886ed3b?crop=entropy&cs=srgb&fm=jpg&q=85" alt="Car on highway">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trailer Section -->
+        <section id="trailer" class="trailer-section">
+            <div class="container">
+                <div class="section-header scroll-fade-in">
+                    <p class="section-label">Watch If You Dare</p>
+                    <h2 class="section-title">Official Trailer</h2>
+                </div>
+                
+                <div class="trailer-container scroll-bounce-in">
+                    <div class="rec-indicator">
+                        <span class="rec-dot"></span>
+                        <span class="rec-text">REC</span>
+                    </div>
+                    
+                    <div class="video-wrapper">
+                        <iframe
+                            src="https://www.youtube.com/embed/dQw4w9WgXcQ?controls=1&modestbranding=1&rel=0"
+                            title="Locked In Fear - Official Trailer"
+                            allowfullscreen
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
+                        </iframe>
+                        <div class="scanlines"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wishlist Section -->
+        <section id="wishlist" class="wishlist-section">
+            <div class="container">
+                <div class="wishlist-grid">
+                    <!-- Left side - Text -->
+                    <div class="wishlist-text scroll-slide-left">
+                        <p class="section-label">Be The First To Know</p>
+                        <h2 class="section-title">Join The Wishlist</h2>
+                        <p class="wishlist-description">
+                            Sign up to be notified the moment Locked In Fear becomes available. 
+                            Early supporters will receive exclusive content and behind-the-scenes updates.
+                        </p>
+                        <div class="wishlist-badge">
+                            <span class="badge-dot"></span>
+                            <span class="badge-text">Limited early access available</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Right side - Form -->
+                    <div class="wishlist-form-container scroll-slide-right">
+                        <div class="form-header">
+                            <span class="form-comment">// CLASSIFIED REGISTRATION</span>
+                        </div>
+                        
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSf_SI1_7vhSlMf1K8jQ7CH5Un0wUyq6u1H2KlScooOQkflASg/viewform?usp=publish-editor" class="btn btn-primary btn-submit" target="_blank">JOIN THE WISHLIST</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="footer" class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <h3 class="footer-title">Locked In Fear</h3>
+                        <p class="footer-copyright">© 2025 All Rights Reserved</p>
+                    </div>
+                    
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 7-7 7-7" stroke="currentColor" stroke-width="2" fill="none"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+                                <circle cx="17.5" cy="6.5" r="1.5"></circle>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
